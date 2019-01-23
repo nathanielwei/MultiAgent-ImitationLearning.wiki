@@ -45,3 +45,11 @@ For details, see [FIFA2002](http://www.cheatcc.com/pc/sg/fifa_2002.txt)
           RS        Right Striker
           ST        Striker
           LS        Left Striker
+
+
+# 2. Import data
+picklefile=open('train_data.pkl','rb')
+data=pickle.load(picklefile,encoding='latin-1')
+
+with open('train_data.pkl','rb') as f:
+    data = pickle.load(f,encoding='latin-1')
