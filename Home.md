@@ -1,4 +1,5 @@
 Welcome to the MultiAgent-ImitationLearning wiki!
+by Nathaniel, Zikai Wei
 
 # 1. Abbreviation and Terms
 For details, see [FIFA2002](http://www.cheatcc.com/pc/sg/fifa_2002.txt)   
